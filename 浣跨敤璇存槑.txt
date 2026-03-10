@@ -1,0 +1,11 @@
+1. ta-slides的keypoints和slides中的presenter notes本意是给TA备习题课用的，不知所云非常正常，可以尝试上网搜一下。
+2. Slides是用keynote做的，因为有动画。原文件在这：https://github.com/caoster/23f-CS101-recitation-slides。有错误欢迎联系，但是不保证有售后。
+3. 在23年，Greedy和DP是这门课最难且最重要的part，所以跟他们有关的资料也是最多的。other/ 下面的额外资料就是详解或者方法总结。
+4. 这门课还是不错的，大伙加油捏。
+
+5. 夹带私货：我从来不理解把笔记卖钱的行为，买这东西更是纯智商税，看这条不爽建议硬气点别用。所以：
+请不要出售基于本资料整理的学习笔记或衍生内容。希望这些知识能够在开放、共享的氛围中传播，而不是成为买卖的商品。
+
+本文件夹资料仅供学习交流使用，禁止商业用途与转卖。
+基于 CC BY-NC-SA 4.0 国际协议 发布。
+https://creativecommons.org/licenses/by-nc-sa/4.0/
